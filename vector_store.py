@@ -34,7 +34,7 @@ class VectorStore:
             return
             
         try:
-            texts = [doc.page_content for doc in documents if isinstance(doc, Document)]
+            texts = [doc.page_content for doc in documents]
             embeddings = self.model.encode(texts)
             
             # Add documents to the store
