@@ -4,7 +4,11 @@ import streamlit as st
 import tempfile
 import os
 
-# Import the app module
+# Provide a dummy API key for tests.
+# The tests mock the application behavior, so no real API call is made.
+os.environ["OPENAI_API_KEY"] = "test-api-key"
+
+# Import the app module after setting the test environment variable
 import app
 
 

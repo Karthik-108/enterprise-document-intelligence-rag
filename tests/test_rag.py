@@ -17,7 +17,7 @@ class TestRAG:
         assert rag.vector_store == vector_store
         
         # Verify ChatOpenAI was initialized correctly
-        mock_openai.assert_called_once_with(model_name="gpt-3.5-turbo")
+        mock_openai.assert_called_once_with(temperature=0.7)
     
     def test_generate_answer_no_docs(self, rag_instance):
         """Test generate_answer when no documents are found."""

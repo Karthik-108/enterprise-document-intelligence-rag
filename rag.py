@@ -19,7 +19,7 @@ class RAG:
             temperature: Model temperature for response generation
         """
         self.vector_store = vector_store
-        self.model = ChatOpenAI(model_name="gpt-3.5-turbo")
+        self.model = ChatOpenAI(temperature=temperature)
         
 
     def generate_answer(self, query: str, k: int = 4) -> str:
